@@ -2329,3 +2329,5 @@ https://streaming.onnethn.com/UNIMAS/index.m3u8
 https://streaming.onnethn.com/COMEDY_CENTRAL_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO2LatinAmerica.us@SD",HBO 2 Latin America (720p)
 https://streaming.onnethn.com/HBO2/playlist.m3u8
+#EXTINF:-1 tvg-id="CNN.us",CNN
+https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8
