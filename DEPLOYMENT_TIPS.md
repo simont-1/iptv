@@ -188,13 +188,17 @@ if counts look off, wait and retry (the git ref itself updates immediately).
 7. `git checkout origin/gh-pages -- <paths>` into `master` drags generated files
    into the wrong branch — prefer the `/tmp` clone method above.
 
-## Current deployment state (Oct 18 2026)
+## Current deployment state (Dec 26 2026)
 
-- `gh-pages` tip: `78f0aa2` (regeneration `f1e4873` + CRLF normalization/marker)
-- `index.m3u`: 3,720 entries, China 204, CRLF, 0 non-eng/zho leaks
-- `index.country.m3u`: 3,656 entries (3,655 filtered + CNN); `countries/cn.m3u`
-  regenerated fresh
-- Generated from 4,792 filtered streams (of 18,110); tree refresh vs Sept deploy:
-  814 modified, 13 added, 9 removed (upstream city/raw/source drift)
+- Rebased onto `upstream/master` `eb4ed289` (Dec 27 bot commit); fork master
+  `cd240c0` (plus docs commit), upstream was 590 commits ahead of Oct 18 base
+- `gh-pages` tip: `c8e173b`
+- `index.m3u`: 3,750 entries, China 221 (157 db + 48 cn-1 + 16 cn-2), CRLF,
+  0 non-eng/zho leaks
+- `index.country.m3u`: 3,686 entries (3,685 filtered + CNN); `countries/cn.m3u`
+  has 157 entries
+- Generated from 4,838 filtered streams (of 18,775); tree includes the new
+  upstream `locales/` (en, es) and `raw/` output (2,836 files total)
 - CNN URL present twice in `index.m3u` (own `CNN.us` + upstream
-  `CNNInternational.us@NorthAmerica`, same CloudFront URL — expected)
+  `CNNInternational.us@NorthAmerica`, same CloudFront URL — expected); CN-1
+  deployed `countries/cn-1.m3u` is byte-identical to `custom/cn-1.m3u`
