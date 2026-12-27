@@ -1,25 +1,441 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Ameritrade.us@SD" tvg-logo="https://images-na.ssl-images-amazon.com/images/I/71CZKwin9mL.png" group-title="Business",Ameritrade (United States) (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="50CentAction.us@SD",50 Cent Action (United States) (1080p) [Geo-blocked]
+https://amg00353-amg00353c49-vizio-us-7989.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="DuckDynasty.us@UK",Duck Dynasty (United States) (1080p) [Geo-blocked]
+https://amg00276-amg00276c2-vizio-us-4044.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ColdCaseFiles.us@SD",Cold Case Files (United States) (1080p) [Geo-blocked]
+https://amg00276-amg00276c3-vizio-us-4063.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Crime360.us@SD",Crime 360 (United States) (1080p)
+https://f82e592c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQ3JpbWUzNjBfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="ABC.us@WSBTV",ABC (United States) WSB-TV (1080p) [Geo-blocked]
+https://amg00327-coxmediagroup-wsbbreaking-vizious-lg4u0.amagi.tv/playlist/amg00327-coxmediagroup-wsbbreaking-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="ABC.us@WMARTV",ABC (United States) WMAR-TV (1080p)
+https://amg01438-amg01438c22-vizio-us-10908.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ABC.us@WBAYTV",ABC (United States) WBAY-TV (1080p) [Geo-blocked]
+https://amg00312-amg00312c54-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c54-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="ABC.us@KATC",ABC (United States) KATC (1080p)
+https://amg01438-amg01438c4-vizio-us-10920.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ABC.us@WEWSTV",ABC (United States) WEWS-TV (1080p)
+https://amg01438-amg01438c1-vizio-us-10865.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ABC.us@KIVITV",ABC (United States) KIVI-TV (1080p)
+https://amg01438-amg01438c5-vizio-us-10929.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ABC.us@WWSB",ABC (United States) WWSB (1080p) [Geo-blocked]
+https://amg00312-amg00312c30-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c30-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="ABC.us@WSOCTV",ABC (United States) WSOC-TV (1080p) [Geo-blocked]
+https://amg00327-coxmediagroup-wsocbreakingnews-vizious-ni1pz.amagi.tv/playlist/amg00327-coxmediagroup-wsocbreakingnews-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="ABC.us@WCPOTV",ABC (United States) WCPO-TV (1080p)
+https://amg01438-amg01438c29-vizio-us-10903.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ABC.us@WFTV",ABC (United States) WFTV (1080p) [Geo-blocked]
+https://amg00327-coxmediagroup-wftvbreakingnews-vizious-bfgi2.amagi.tv/ts-eu-w1-n2/playlist/amg00327-coxmediagroup-wftvbreakingnews-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="ABC.us@KGUNTV",ABC (United States) KGUN-TV (1080p)
+https://amg01438-amg01438c3-vizio-us-10813.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ABC.us@KGTV",ABC (United States) KGTV (1080p)
+https://amg01438-amg01438c6-vizio-us-10897.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="KNXVTV611.us@HD",KNXV-TV 61.1 (United States) (1080p)
+https://amg01438-amg01438c7-vizio-us-10930.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ABC.us@KEROTV",ABC (United States) KERO-TV (1080p)
+https://amg01438-amg01438c13-vizio-us-10921.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ABC.us@KXXV",ABC (United States) KXXV (1080p)
+https://amg01438-amg01438c28-vizio-us-10893.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ABC.us@WTXLTV",ABC (United States) WTXL-TV (1080p)
+https://amg01438-amg01438c38-vizio-us-10917.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="WFTSTV321.us@HD",WFTS-TV 32.1 (United States) (1080p)
+https://amg01438-amg01438c12-vizio-us-10904.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ABC.us@KTRKTV",ABC (United States) KTRK-TV (1080p)
+https://amg01438-amg01438c18-vizio-us-10901.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ACCDigitalNetwork.us@SD",ACC Digital Network (United States) (1080p) [Geo-blocked]
+https://amg01258-raycom-amg01258c6-vizio-us-2847.playouts.now.amagi.tv/playlist/amg01258-raycomsportsfast-accdigitalnetworkroku-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="AccuWeatherNOW.us@SD",AccuWeather NOW (United States) (1080p) [Geo-blocked]
+https://amg00684-amg00684c1-vizio-us-7303.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="AlwaysFunnyVideos.us@SD",Always Funny Videos (United States) (720p)
+https://linear-12.frequency.stream/mt/vizio/12/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="AMCThrillers.us@SD",AMC Thrillers (United States) (1080p)
+https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="AllRealitybyWEtv.us@SD",All Reality by WE tv (United States) (1080p)
+https://amc-absolutereality-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ALLBLKGems.us@SD",ALLBLK Gems (United States) (1080p)
+https://amc-allblk-gems-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Portlandia.us@SD",Portlandia (United States) (1080p)
+https://amc-portlandia-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ScaresbyShudder.us@SD",Scares by Shudder (United States) (1080p)
+https://amc-scaresbyshudder-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TheWalkingDeadUniverse.us@SD",The Walking Dead Universe (United States) (1080p)
+https://amc-twdfanexperience-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="AFV.us@SD",AFV (United States) (1080p)
+https://linear-1208.frequency.stream/mt/vizio/1208/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="AmericasTestKitchen.us@SD",America's Test Kitchen (United States) (1080p) [Geo-blocked]
+https://amg01420-americastestkitchen-amg01420c1-vizio-us-887.playouts.now.amagi.tv/playlist/amg01420-americastestkitchen-americastestkitchen-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="Ameritrade.us@SD",Ameritrade (United States) (1080p) [Not 24/7]
 https://tdameritrade-vizio.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="AWEPlus.us@SD" tvg-logo="https://i.imgur.com/hL8i7Ar.png" group-title="General",AWE Plus (United States) (720p)
+#EXTINF:-1 tvg-id="AngerManagementChannel.us@SD",Anger Management Channel (United States) (1080p)
+https://amg00346-vizioinc-angermgmtvizio-vizious-ju2sh.amagi.tv/playlist/amg00346-vizioinc-angermgmtvizio-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="AreWeThereYet.us@SD",Are We There Yet? (United States) (1080p) [Geo-blocked]
+https://amg00353-lionsgatestudio-arewethereyet-vizious-1b2pj.amagi.tv/playlist/amg00353-lionsgatestudio-arewethereyet-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="AtHomewithFamilyHandyman.us@SD",At Home with Family Handyman (United States) (720p)
+https://4279a62a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQXRIb21ld2l0aEZhbWlseUhhbmR5bWFuX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="AWEPlus.us@SD",AWE Plus (United States) (720p)
 https://aweencore-vizio.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="BlackNewsChannel.us@SD" tvg-logo="https://i.imgur.com/oX5oR4d.png" group-title="News",Black News Channel (United States) (720p)
-https://blacknewschannel-vizio.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="FoxSoul.us@SD" tvg-logo="https://i.imgur.com/YIamDGn.png" group-title="Culture",Fox Soul (United States) (1080p)
+#EXTINF:-1 tvg-id="Baywatch.us@US",Baywatch (United States) (1080p) [Geo-blocked]
+https://amg00145-buzzr-bigballs-baywatch-vizious-ky2ls.amagi.tv/playlist/amg00145-buzzr-bigballs-baywatch-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="AntiquesRoadshowUK.us@SD",Antiques Roadshow UK (United States) (1080p)
+https://bbc-antiquesroadshowuk-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="DoctorWhoClassic.us@US",Doctor Who Classic (United States) (1080p)
+https://bbc-classicdrwho-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="BBCDrama.uk@US",BBC Drama (United Kingdom) US (1080p)
+https://linear-938.frequency.stream/mt/vizio/938/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="BBCEarth.uk@US",BBC Earth (United Kingdom) US (1080p)
+https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="BBCNews.uk@NorthAmerica",BBC News (United Kingdom) North America (1080p)
+https://b638a299.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQkJDTmV3c19ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="TopGear.uk@SD",Top Gear (United Kingdom) (1080p)
+https://amg00793-amg00793c5-vizio-us-2666.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbctopgear8minother-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="BestofDrPhil.us@SD",Best of Dr Phil (United States) (1080p)
+https://44afb29d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRHJQaGlsX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="BloombergOriginals.us@US",Bloomberg Originals (United States) (1080p)
+https://2fa38f3b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQmxvb21iZXJnT3JpZ2luYWxzLTFfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="BounceXL.us@SD",Bounce XL (United States) (1080p)
+https://9286b882.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQm91bmNlWExfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="BritBoxMysteries.us@SD",BritBox Mysteries (United States) (1080p)
+https://linear-796.frequency.stream/mt/vizio/796/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="Buzzr.us@SD",Buzzr (United States) (1080p) [Geo-blocked]
+https://buzzr-vizio.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="BYUTV.us@SD",BYU TV (United States) (1080p) [Geo-blocked]
+https://amg02604-byutv-amg02604c2-vizio-us-3726.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CBS.us@KTVQ",CBS (United States) KTVQ (1080p)
+https://amg01438-amg01438c27-vizio-us-10895.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="WBTV641.us@HD",WBTV 64.1 (United States) (1080p) [Geo-blocked]
+https://amg00312-amg00312c42-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c42-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="CBS.us@KRTV",CBS (United States) KRTV (1080p)
+https://amg01438-amg01438c36-vizio-us-10859.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CBS.us@WFSB",CBS (United States) WFSB (1080p) [Geo-blocked]
+https://amg00312-amg00312c55-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c55-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="CBS.us@WTKR",CBS (United States) WTKR (1080p)
+https://amg01438-amg01438c24-vizio-us-10860.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CBS.us@KMTVTV",CBS (United States) KMTV-TV (1080p)
+https://amg01438-amg01438c9-vizio-us-10858.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="3TV.us@KTVK",3TV (United States) (1080p) [Geo-blocked]
+https://amg00312-amg00312c59-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c59-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="CBS.us@KMOV",CBS (United States) KMOV (1080p) [Geo-blocked]
+https://amg00312-amg00312c44-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c44-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="MNT.us@KCTV",MNT (United States) KCTV (1080p) [Geo-blocked]
+https://amg00312-amg00312c41-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c41-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="Roar.us@WTVF",Roar (United States) WTVF (1080p)
+https://amg01438-amg01438c25-vizio-us-10911.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CBS.us@WTVRTV",CBS (United States) WTVR-TV (1080p)
+https://amg01438-amg01438c39-vizio-us-10910.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CBS.us@KBZK",CBS (United States) KBZK (1080p)
+https://amg01438-amg01438c32-vizio-us-10898.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CBS.us@WHIOTV",CBS (United States) WHIO-TV (1080p) [Geo-blocked]
+https://amg00327-coxmediagroup-whiobreakingnews-vizious-stiqu.amagi.tv/playlist/amg00327-coxmediagroup-whiobreakingnews-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="CBS.us@WDBJ",CBS (United States) WDBJ (1080p) [Geo-blocked]
+https://amg00312-amg00312c40-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c40-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="CBS.us@KIROTV",CBS (United States) KIRO-TV (1080p) [Geo-blocked]
+https://amg00327-coxmediagroup-kirobreakingnews-vizious-vumic.amagi.tv/playlist/amg00327-coxmediagroup-kirobreakingnews-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="CBS.us@WVLTTV",CBS (United States) WVLT-TV (1080p) [Geo-blocked]
+https://amg00312-amg00312c37-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c37-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="CBS.us@KPAXTV",CBS (United States) KPAX-TV (1080p)
+https://amg01438-amg01438c14-vizio-us-10931.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CBS.us@KOLDTV",CBS (United States) KOLD-TV (1080p) [Geo-blocked]
+https://amg00312-amg00312c49-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c49-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="MNT.us@WOIO",MNT (United States) WOIO (1080p) [Geo-blocked]
+https://amg00312-amg00312c60-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c60-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="CBS.us@WKYTTV",CBS (United States) WKYT-TV (1080p) [Geo-blocked]
+https://amg00312-amg00312c38-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c38-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="CBS.us@WANF",CBS (United States) WANF (1080p) [Geo-blocked]
+https://amg00312-amg00312c28-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c28-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="CBS.us@WJAXTV",CBS (United States) WJAX-TV (1080p) [Geo-blocked]
+https://amg00327-coxmediagroup-wjaxbreakingnews-vizious-zajcz.amagi.tv/playlist/amg00327-coxmediagroup-wjaxbreakingnews-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="Circle.us@SD",Circle (United States) (1080p)
+https://vizioaaaa-circle-vizio-ydmfg.amagi.tv/playlist/vizioAAAA-circle-vizio/playlist.m3u8
+#EXTINF:-1 tvg-id="CNNHeadlines.us@SD",CNN Headlines (United States) (1080p) [Geo-blocked]
+https://amg01918-cnnus-amg01918c1-vizio-us-1813.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnheadlines-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="CNNOriginals.us@SD",CNN Originals (United States) (1080p)
+https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="ComedyDynamics.us@SD",Comedy Dynamics (United States) (720p)
+https://linear-903.frequency.stream/mt/vizio/903/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="Backstage.us@SD",Backstage (United States) (1080p) [Geo-blocked]
+https://fusexl-vizio.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="SpaceScienceNow.us@SD",Space Science Now (United States) (1080p) [Geo-blocked]
+https://amg00376-magellan-amg00376c13-vizio-us-1392.playouts.now.amagi.tv/playlist/amg00376-magellantv-spacesciencenowmainus-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="CourtTV.us@SD",Court TV (United States) (1080p)
+https://wurlewscripps.global.transmit.live/hls/6913ad861e71ac7d1225dd7c/v1/scripps_courttv_2/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="DangerTV.us@SD",Danger TV (United States) (1080p)
+https://wurldangertv.global.transmit.live/hls/6862ae41cebca70ae8b8c068/v1/dangertv/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="DarkMatterTV.us@SD",Dark Matter TV (United States) (1080p)
+https://wurltricoast.global.transmit.live/hls/67f032bce3ed1615e41629bf/playlist.m3u8
+#EXTINF:-1 tvg-id="DealorNoDeal.us@SD",Deal or No Deal (United States) (1080p)
+https://amg00627-amg00627c21-amgplt0022-zs.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00627-banijaygroup-dealornodeal-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="Degrassi.us@US",Degrassi (United States) (1080p) [Geo-blocked]
+https://amg01927-amg01927c6-amgplt0022.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg01927-amg01927c6-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="DiscoveryTurbo.us@SD",Discovery Turbo (United States) (1080p) [Geo-blocked]
+https://amg00136-wbd-amg00136c57-vizio-us-8927.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="DogtheBountyHunter.us@US",Dog the Bounty Hunter (United States) (1080p) [Geo-blocked]
+https://amg00276-amg00276c10-vizio-us-4062.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="DogWhisperer.us@UK",Dog Whisperer (United States) (1080p) [Geo-blocked]
+https://amg01201-amg01201c30-vizio-us-4216.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="DoveChannel.us@SD",Dove Channel (United States) (1080p)
+https://linear-896.frequency.stream/mt/vizio/896/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="EbonyTVbyLionsgate.us@SD",Ebony TV by Lionsgate (United States) (1080p) [Geo-blocked]
+https://amg00353-lionsgatestudios-amg00353c12-vizio-us-1086.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ElectricNow.us@SD",Electric Now (United States) (1080p) [Geo-blocked]
+https://amg01705-amg01705c1-amgplt0022.playout.now3.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="FailArmy.us@US",FailArmy (United States) (720p)
+https://482d9335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRmFpbEFybXlfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="FearFactor.us@US",Fear Factor (United States) (1080p) [Geo-blocked]
+https://amg00627-amg00627c24-amgplt0022-zs.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00627-banijaygroup-fearfactor-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk@English",FIFA+ (United Kingdom) (1080p)
+https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us@WJBK",Fox (United States) WJBK (1080p)
+https://amg00488-foxdigital-fox2detroitwjbk-vizious-v1gln.amagi.tv/playlist/amg00488-foxdigital-fox2detroitwjbk-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="FoxWeather.us@KTVU",Fox Weather (United States) KTVU (1080p)
+https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us@KDFW",Fox (United States) KDFW (1080p)
+https://amg00488-foxdigital-fox4dallaskdfw-vizious-g5zvc.amagi.tv/playlist/amg00488-foxdigital-fox4dallaskdfw-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us@WAGATV",Fox (United States) WAGA-TV (1080p)
+https://amg00488-foxdigital-fox5atlantawaga-vizious-3m41r.amagi.tv/playlist/amg00488-foxdigital-fox5atlantawaga-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us@KVVUTV",Fox (United States) KVVU-TV (1080p) [Geo-blocked]
+https://amg00312-amg00312c57-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c57-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us@WNYW",Fox (United States) WNYW (1080p) [Geo-blocked]
+https://amg00488-foxdigital-amg00488c7-vizio-us-903.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox5newyorkwnyw-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us@WTTG",Fox (United States) WTTG (1080p)
+https://amg00488-foxdigital-fox5dcwttg-vizious-c0eh0.amagi.tv/playlist/amg00488-foxdigital-fox5dcwttg-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us@WBRC",Fox (United States) WBRC (1080p) [Geo-blocked]
+https://amg00312-amg00312c32-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c32-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us@WITI",Fox (United States) WITI (1080p) [Geo-blocked]
+https://amg00488-foxdigital-amg00488c5-vizio-us-901.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox6milwaukeewiti-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us@KTBC",Fox (United States) KTBC (1080p) [Geo-blocked]
+https://amg00488-foxdigital-amg00488c3-vizio-us-899.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox7austinktbc-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us@WVUEDT",Fox (United States) WVUE-DT (1080p) [Geo-blocked]
+https://amg00312-amg00312c34-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c34-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us@KMSPTV",Fox (United States) KMSP-TV (1080p) [Geo-blocked]
+https://amg00488-foxdigital-amg00488c8-vizio-us-904.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox9minneapoliskmsp-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us@WALATV",Fox (United States) WALA-TV (1080p) [Geo-blocked]
+https://amg00312-amg00312c36-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c36-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us@KSAZTV",Fox (United States) KSAZ-TV (1080p) [Geo-blocked]
+https://amg00488-foxdigital-amg00488c2-vizio-us-898.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox10ksazphoenix-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us@KTTV",Fox (United States) KTTV (1080p)
+https://amg00488-foxdigital-fox11losangeleskttv-vizious-a7b8z.amagi.tv/playlist/amg00488-foxdigital-fox11losangeleskttv-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="MNT.us@KPTV",MNT (United States) KPTV (1080p) [Geo-blocked]
+https://amg00312-amg00312c43-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c43-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us@KSTU",Fox (United States) KSTU (1080p)
+https://amg01438-amg01438c10-vizio-us-10896.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us@KCPQ",Fox (United States) KCPQ (1080p)
+https://amg00488-foxdigital-fox13seattlekcpq-vizious-a31ok.amagi.tv/playlist/amg00488-foxdigital-fox13seattlekcpq-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us@WTVT",Fox (United States) WTVT (1080p)
+https://amg00488-foxdigital-fox13tampabaywtvt-vizious-xr5q9.amagi.tv/playlist/amg00488-foxdigital-fox13tampabaywtvt-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us@WXMI",Fox (United States) WXMI (1080p)
+https://amg01438-amg01438c37-vizio-us-10912.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us@WXIXTV",Fox (United States) WXIX-TV (1080p) [Geo-blocked]
+https://amg00312-amg00312c56-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c56-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us@WHNS",Fox (United States) WHNS (1080p) [Geo-blocked]
+https://amg00312-amg00312c31-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c31-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us@WFXT",Fox (United States) WFXT (1080p) [Geo-blocked]
+https://amg00327-coxmediagroup-wfxtbreakingnews-vizious-bu33h.amagi.tv/ts-eu-w1-n2/playlist/amg00327-coxmediagroup-wfxtbreakingnews-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us@KRIV",Fox (United States) KRIV (1080p) [Geo-blocked]
+https://amg00488-foxdigital-amg00488c1-vizio-us-892.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox26houstonkriv-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us@WTXFTV",Fox (United States) WTXF-TV (1080p)
+https://amg00488-foxdigital-fox29philadelphiawtx-vizious-x0v1b.amagi.tv/playlist/amg00488-foxdigital-fox29philadelphiawtx-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="FoxWeather.us@WFLD",Fox Weather (United States) WFLD (1080p) [Geo-blocked]
+https://amg00488-foxdigital-amg00488c4-vizio-us-900.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="FoxWeather.us@WOFL",Fox Weather (United States) WOFL (1080p)
+https://amg00488-foxdigital-fox35orlandowofl-vizious-i7zzw.amagi.tv/playlist/amg00488-foxdigital-fox35orlandowofl-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="FoxSoul.us@SD",Fox Soul (United States) (1080p)
 https://foxsoul-vizio.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="JohnnyCarsonTV.us@SD" tvg-logo="https://i.imgur.com/KBTqpJ7.png" group-title="Series",Johnny Carson TV (United States) (720p)
-https://johnnycarson-vizio.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="MysteryScienceTheater3000.us@SD" tvg-logo="https://i.imgur.com/8KWjY4o.png" group-title="Comedy",Mystery Science Theater 3000 (United States) (1080p)
-https://mst3k-vizio.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Newsmax2.us@SD" tvg-logo="https://i.imgur.com/iE1izWq.png" group-title="News",Newsmax 2 (United States) (1080p)
+#EXTINF:-1 tvg-id="Fox.us@WDRB",Fox (United States) WDRB (1080p)
+https://amg00312-amg00312c33-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c33-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="FoxWeather.us@SD",Fox Weather (United States) (1080p)
+https://amg01542-foxweatherllc-weather-vizious-exojt.amagi.tv/playlist/amg01542-foxweatherllc-weather-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="FuboSportsNetwork.us@SD",Fubo Sports Network (United States) (1080p)
+https://wurlfubo.global.transmit.live/hls/67eb094ee3ed1615e41629ae/v1/fubotv_fubo_sports_network_1/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="GameShowCentral.us@SD",Game Show Central (United States) (1080p)
+https://d56be438.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fR2FtZVNob3dDZW50cmFsX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="GhostHunters.us@UK",Ghost Hunters (United States) (1080p) [Geo-blocked]
+https://amg00353-amg00353c18-vizio-us-2661.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-ghosthunters-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="GritXtra.us@SD",Grit Xtra (United States) (1080p)
+https://286eba24.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fR3JpdFh0cmFfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="HauntTV.ca@SD",HauntTV (Canada) (1080p) [Geo-blocked]
+https://amg00346-vizioinc-haunttvus-vizio-vizious-gczvd.amagi.tv/playlist/amg00346-vizioinc-haunttvus-vizio-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="Heartland.us@Eastern",Heartland (United States) (1080p) [Geo-blocked]
+https://amg00353-amg00353c68-vizio-us-9821.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HerSphere.us@SD",HerSphere (United States) (1080p) [Geo-blocked]
+https://amg00353-lionsgatestudios-amg00353c3-vizio-us-802.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-hersphere-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="HistoryHit.uk@SD",History Hit (United Kingdom) (1080p) [Geo-blocked]
+https://lds-timeline-vizio.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HomeMadeNation.us@SD",Home.Made.Nation (United States) (1080p)
+https://3cfa9d89.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTGl2ZWx5UGxhY2VfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="Homeful.ca@US",Homeful (Canada) US (1080p)
+https://amg01515-blueskyeenterta-homefulusa-vizious-lreuq.amagi.tv/playlist/amg01515-blueskyeenterta-homefulusa-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="HSN.us@East",HSN (United States) (1080p)
+https://986a99ca.wurl.com/v1/hsn_samsung/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="IONTV.us@East",ION TV (United States) (1080p)
+https://wurlewscripps.global.transmit.live/hls/68b9b0338cacd6fc468c222c/v1/scripps_ion_1/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="IONMystery.us@SD",ION Mystery (United States) (1080p)
+https://bdd9b4ef.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fSU9OTXlzdGVyeV9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="IONPlus.us@East",ION Plus (United States) (1080p)
+https://6358c493.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fSW9uUGx1c19ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="JoelOsteenNetwork.us@HD",Joel Osteen Network (United States) (1080p)
+https://linear-860.frequency.stream/mt/vizio/860/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="JohnnyCarsonTV.us@SD",Johnny Carson TV (United States) (720p)
+https://vizioaaaa-johnnycarson-vizio-8fyqr.amagi.tv/playlist/vizioAAAA-johnnycarson-vizio/playlist.m3u8
+#EXTINF:-1 tvg-id="JudgeFaith.us@SD",Judge Faith (United States) (1080p) [Geo-blocked]
+https://amg18477-mycode-amg18477c1-vizio-us-9644.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="LaffMore.us@HD",Laff More (United States) (1080p) [Geo-blocked]
+https://amg01438-amg01438c45-vizio-us-9921.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="LawCrime.us@SD",Law & Crime (United States) (720p)
+https://d7fab335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTGF3YW5kQ3JpbWUtMV9ITFM/playlist-absolute_scte_v2.m3u8
+#EXTINF:-1 tvg-id="LiveNOWfromFOX.us@SD",LiveNOW from FOX (United States) (720p)
+https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="LocalNow.us@SD",Local Now (United States) (720p) [Geo-blocked]
+https://localnow-vizio.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="KevinHartsLOLNetwork.us@SD",Kevin Hart's LOL! Network (United States) (1080p) [Geo-blocked]
+https://amg00375-amg00375c14-vizio-us-9816.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="LoveNature.ca@SD",Love Nature (Canada) (1080p) [Geo-blocked]
+https://vizioaaaa-blueantmedia-usa-vizio-pghll.amagi.tv/playlist/vizioAAAA-blueantmedia-usa-vizio/playlist.m3u8
+#EXTINF:-1 tvg-id="LovePets.ca@US",Love Pets (Canada) (1080p) [Geo-blocked]
+https://amg01515-amg01515c20-amgplt0022-zs.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00090-blueantllc-lovepetsusa-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="LoveThyNeighbor.us@SD",Love Thy Neighbor (United States) (1080p) [Geo-blocked]
+https://amg00353-amg00353c48-vizio-us-8534.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="MaverickBlackCinema.us@SD",Maverick Black Cinema (United States) (1080p)
+https://wurlmaverickentertainment.global.transmit.live/hls/699df6f877454f2624d7653d/playlist.m3u8
+#EXTINF:-1 tvg-id="MidsomerMurders.us@SD",Midsomer Murders (United States) (1080p)
+https://all3media-midsomer-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="MonsterJam.us@SD",Monster Jam (United States) (1080p)
+https://wurlspacemob.global.transmit.live/hls/6791101f0b2848c81efe74d7/v1/answermedia_monsterjam_1/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="MovieSphere.us@US",MovieSphere (United States) (1080p) [Geo-blocked]
+https://amg00353-lionsgatestudios-amg00353c2-vizio-us-801.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-moviesphere-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="MysteryScienceTheater3000.us@SD",Mystery Science Theater 3000 (United States) (1080p)
+https://vizioaaaa-mst3k-vizio-eclzp.amagi.tv/playlist/vizioAAAA-mst3k-vizio/playlist.m3u8
+#EXTINF:-1 tvg-id="NashBridges.us@SD",Nash Bridges (United States) (1080p) [Geo-blocked]
+https://amg00353-amg00353c35-vizio-us-8780.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NBC.us@KJRHTV",NBC (United States) KJRH-TV (1080p)
+https://amg01438-amg01438c8-vizio-us-10941.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NBC.us@WTMJTV",NBC (United States) WTMJ-TV (1080p)
+https://amg01438-amg01438c40-vizio-us-10892.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NBC.us@WSMVTV",NBC (United States) WSMV-TV (1080p) [Geo-blocked]
+https://amg00312-amg00312c45-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c45-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="NBC.us@KOAATV",NBC (United States) KOAA-TV (1080p)
+https://amg01438-amg01438c11-vizio-us-10928.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NBC.us@WMCTV",NBC (United States) WMC-TV (1080p) [Geo-blocked]
+https://amg00312-amg00312c58-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c58-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="NBC.us@WPTVTV",NBC (United States) WPTV-TV (1080p)
+https://amg01438-amg01438c2-vizio-us-10862.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NBC.us@KRISTV",NBC (United States) KRIS-TV (1080p)
+https://amg01438-amg01438c15-vizio-us-10864.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NBC.us@KSBY",NBC (United States) KSBY (1080p)
+https://amg01438-amg01438c17-vizio-us-10900.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NBC.us@WPXI",NBC (United States) WPXI (1080p) [Geo-blocked]
+https://amg00327-coxmediagroup-wpxibreakingnews-vizious-pmku2.amagi.tv/ts-eu-w1-n2/playlist/amg00327-coxmediagroup-wpxibreakingnews-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="NBC.us@KTVHDT",NBC (United States) KTVH-DT (1080p)
+https://amg01438-amg01438c26-vizio-us-10902.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TheCW.us@WWBT",The CW (United States) WWBT (1080p) [Geo-blocked]
+https://amg00312-amg00312c35-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c35-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="NBC.us@WGBATV",NBC (United States) WGBA-TV (1080p)
+https://amg01438-amg01438c31-vizio-us-10906.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NBC.us@KSHBTV",NBC (United States) KSHB-TV (1080p)
+https://amg01438-amg01438c35-vizio-us-10899.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="News12NewYork.us@SD",News12 New York (United States) (1080p)
+https://cda7bae2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTmV3czEyTmV3WW9ya19ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="Newsmax2.us@SD",Newsmax 2 (United States) (1080p)
 https://newsmax-vizio.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Pac12Insider.us@SD" tvg-logo="https://i.imgur.com/736QREy.png" group-title="Sports",Pac-12 Insider (United States) (720p)
+#EXTINF:-1 tvg-id="NinjaKidzTV.us@SD",Ninja Kidz TV (United States) (1080p)
+https://playworksdigital-ninjakidztv-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Nosey.us@US",Nosey (United States) (1080p) [Geo-blocked]
+https://amg00514-amg00514c7-amgplt0022.playout.now3.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="OnPatrolLive.us@HD",On Patrol: Live (United States) (1080p)
+https://linear-1287.frequency.stream/mt/vizio/1287/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="OuterSphere.us@SD",OuterSphere (United States) (1080p) [Geo-blocked]
+https://amg00353-amg00353c17-vizio-us-2569.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-outersphere-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="Pac12Insider.us@SD",Pac-12 Insider (United States) (720p)
 https://pac12-vizio.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TheCarolBurnettShow.us@SD" tvg-logo="https://i.imgur.com/1a03FlX.png" group-title="Classic",The Carol Burnett Show (United States) (1080p)
-https://carolburnett-vizio.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="XploreTV.us@SD" tvg-logo="https://i.imgur.com/WaGRlFO.png" group-title="Entertainment",Xplore TV (United States) (1080p)
+#EXTINF:-1 tvg-id="PBRRidePass.us@SD",PBR RidePass (United States) (1080p) [Geo-blocked]
+https://amg17573-pbr-amg17573c1-vizio-us-6909.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="PBSAntiquesRoadshow.us@SD",PBS Antiques Roadshow (United States) (1080p) [Geo-blocked]
+https://amg02333-pbs-amg02333c8-vizio-us-4411.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="PBSRetro.us@SD",PBS Retro (United States) (1080p) [Geo-blocked]
+https://amg02333-pbs-amg02333c6-vizio-us-4416.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="PickleballTV.us@HD",Pickleball TV (United States) (1080p) [Geo-blocked]
+https://amg27547-amg27547c1-amgplt0022.playout.now3.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="PopularScience.us@SD",Popular Science (United States) (1080p) [Geo-blocked]
+https://amg13231-actve-amg13231c5-vizio-us-6143.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerNationTV.us@SD",PowerNation TV (United States) (1080p) [Geo-blocked]
+https://amg01258-raycom-amg01258c1-vizio-us-780.playouts.now.amagi.tv/playlist/amg01258-raycomsportsfast-powernation-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="PureFlixTV.us@SD",Pure Flix TV (United States) (1080p) [Geo-blocked]
+https://amg01884-gac-amg01884c1-vizio-us-5495.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="QVC.us@SD",QVC (United States) (1080p)
+https://653db23c.wurl.com/v1/qvc_samsung/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="RacerSelect.us@SD",Racer Select (United States) (1080p)
+https://amg00378-maverickenterta-mavtv-vizious-y216k.amagi.tv/playlist/amg00378-maverickenterta-mavtv-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="RealAmericasVoice.us@SD",Real America's Voice (United States) (720p)
+https://cba95922.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQW1lcmljYXNWb2ljZV9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="RealWild.uk@SD",Real Wild (United Kingdom) (1080p)
+https://lds-realwild-vizio.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at@US",Red Bull TV (Austria) US (1080p)
+https://freqsyndlin.redbull.com/644/vizio/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="ReelzFamousInfamous.us@HD",Reelz Famous & Infamous (United States) (1080p)
+https://linear-190.frequency.stream/mt/vizio/190/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="RetroCrush.us@SD",RetroCrush (United States) (1080p)
+https://linear-899.frequency.stream/mt/vizio/899/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="ReutersTV.us@SD",Reuters TV (United States) (1080p) [Geo-blocked]
+https://amg00453-reuters-amg00453c1-vizio-us-2107.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="Revry.us@SD",Revry (United States) (1080p)
+https://f5549b59.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fUmV2cnlfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="RyanandFriends.us@SD",Ryan and Friends (United States) (1080p) [Geo-blocked]
+https://pocketwat-ryan-friends-vizio-fr7uq.amagi.tv/playlist/pocketwat-ryan-friends-vizio/playlist.m3u8
+#EXTINF:-1 tvg-id="ScrippsNews.us@SD",Scripps News (United States) (1080p)
+https://c58daada.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fU2NyaXBwc05ld3NfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="SparkTVLightLove.us@SD",Spark TV Light & Love (United States) (1080p)
+https://wurlcandlelight.global.transmit.live/hls/68714af3296cf9171b9d7de5/playlist.m3u8
+#EXTINF:-1 tvg-id="SPEEDVISION.us@SD",SPEEDVISION (United States) (1080p)
+https://linear-1683.frequency.stream/mt/vizio/1683/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="SportsGrid.us@SD",SportsGrid (United States) (1080p)
+https://vizioaaaa-sportsgrid-vizio-ugub0.amagi.tv/playlist/vizioAAAA-sportsgrid-vizio/playlist.m3u8
+#EXTINF:-1 tvg-id="Stadium.us@SD",Stadium (United States) (1080p)
+https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadium_gracenote/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="Tastemade.us@US",Tastemade (United States) (1080p)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/tastemade-tastemadevizio/playlist.m3u8
+#EXTINF:-1 tvg-id="TennisChannel2.us@SD",Tennis Channel 2 (United States) (1080p)
+https://amg01444-tennischannel-amg01444c2-vizio-us-2327.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TheBobRossChannel.us@SD",The Bob Ross Channel (United States) (1080p)
+https://wurlcineverse.global.transmit.live/hls/678863ef58870f59fceabf94/v1/cinedigm_entertainment_corp_thebobrosschannel_1/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="TheCarolBurnettShow.us@SD",The Carol Burnett Show (United States) (1080p)
+https://vizioaaaa-carol-burnett-vizio-xam92.amagi.tv/playlist/vizioAAAA-carol-burnett-vizio/playlist.m3u8
+#EXTINF:-1 tvg-id="TheHillTV.us@SD",The Hill TV (United States) (1080p)
+https://linear-1178.frequency.stream/mt/vizio/1178/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="TheJamieOliverChannel.us@SD",The Jamie Oliver Channel (United States) (1080p) [Geo-blocked]
+https://amg01545-buzzfeedinc-jamieoliver-vizious-xqrpr.amagi.tv/playlist/amg01545-buzzfeedinc-jamieoliver-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="ThePetCollective.us@US",The Pet Collective (United States) (720p)
+https://8bcca9f4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVGhlUGV0Q29sbGVjdGl2ZV9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="ThePriceIsRight.us@HD",The Price Is Right (United States) (1080p) [Geo-blocked]
+https://amg00145-amg00145c21-vizio-us-9478.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TheGrioTV.us@FAST",TheGrio TV (United States) FAST (720p)
+https://blacknewschannel-vizio.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ThisOldHouse.us@SD",This Old House (United States) (1080p) [Geo-blocked]
+https://amg00339-thisoldhouseven-tohvizio-vizious-7lt08.amagi.tv/playlist/amg00339-thisoldhouseven-tohvizio-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="TinyHouseNation.us@SD",Tiny House Nation (United States) (1080p)
+https://42bea5f2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVGlueUhvdXNlTmF0aW9uX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="TribecaChannel.us@SD",Tribeca Channel (United States) (1080p) [Geo-blocked]
+https://amg02042-amg02042c43-vizio-us-11531.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="USATODAY.us@SD",USA TODAY (United States) (1080p)
+https://amg00731-gannettcoinc-usatodaynews-vizious-vfqc9.amagi.tv/playlist/amg00731-gannettcoinc-usatodaynews-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="Vevo80s.us@SD",Vevo '80s (United States) (1080p) [Geo-blocked]
+https://amg00056-vevotv-vevo80s-vizious-qj27c.amagi.tv/playlist/amg00056-vevotv-vevo80s-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="Vevo90s.us@SD",Vevo '90s (United States) (1080p) [Geo-blocked]
+https://amg00056-vevotv-vevo90s-vizious-j79s1.amagi.tv/playlist/amg00056-vevotv-vevo90s-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="VevoCountry.us@SD",Vevo Country (United States) (1080p) [Geo-blocked]
+https://amg00056-vevotv-vevocountry-vizious-nxv37.amagi.tv/playlist/amg00056-vevotv-vevocountry-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="VevoHipHop.us@SD",Vevo Hip Hop (United States) (1080p) [Geo-blocked]
+https://amg00056-vevotv-vevohiphop-vizious-ajd39.amagi.tv/playlist/amg00056-vevotv-vevohiphop-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="VevoRB.us@SD",Vevo R&B (United States) (1080p) [Geo-blocked]
+https://amg00056-vevotv-vevornb-vizious-emf6z.amagi.tv/playlist/amg00056-vevotv-vevornb-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="WaypointTV.us@SD",Waypoint TV (United States) (1080p)
+https://amg00381-waypointcommuni-waypointtv-vizious-v9qqa.amagi.tv/playlist/amg00381-waypointcommuni-waypointtv-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="WeatherNation.us@SD",WeatherNation (United States) (720p)
+https://dada973c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fV2VhdGhlck5hdGlvblRWX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="WeedsNurseJackie.us@SD",Weeds & Nurse Jackie (United States) (1080p) [Geo-blocked]
+https://amg00353-amg00353c38-vizio-us-10595.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="WomensSportsNetwork.us@SD",Women's Sports Network (United States) (1080p)
+https://womensnetwork-vizio.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="XploreTV.us@SD",Xplore TV (United States) (1080p)
 https://xplore-vizio.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="YahooFinance.us@SD" tvg-logo="https://i.imgur.com/43oHsHL.png" group-title="Business",Yahoo! Finance (United States) (720p)
-https://yahoo-vizio.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="YoungHollywood.us@SD" tvg-logo="https://i.imgur.com/X27MGHd.png" group-title="Entertainment",Young Hollywood (United States) (720p)
+#EXTINF:-1 tvg-id="YoungHollywood.us@SD",Young Hollywood (United States) (720p)
 https://younghollywood-vizio.amagi.tv/playlist.m3u8

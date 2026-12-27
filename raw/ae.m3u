@@ -1,19 +1,53 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="AjmanTV.ae@SD" tvg-logo="https://i.imgur.com/hVNIwgE.png" group-title="General",Ajman TV (United Arab Emirates) (1080p)
+#EXTINF:-1 tvg-id="AjmanTV.ae@SD",Ajman TV (United Arab Emirates) (1080p)
 https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
-#EXTINF:-1 tvg-id="MBCBollywood.ae@SD" tvg-logo="https://i.imgur.com/TTAGFHG.png" group-title="Movies",MBC Bollywood (United Arab Emirates) (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="MBC2.ae@SD",MBC 2 (United Arab Emirates) (1080p)
+http://185.9.2.18/chid_375/index.m3u8
+#EXTINF:-1 tvg-id="MBCAction.ae@SD",MBC Action (United Arab Emirates) (1080p)
+http://185.9.2.18/chid_378/index.m3u8
+#EXTINF:-1 tvg-id="MBCAction.ae@SD",MBC Action (United Arab Emirates) (1080p)
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_action/index.m3u8
+#EXTINF:-1 tvg-id="MBCBollywood.ae@SD",MBC Bollywood (United Arab Emirates) (1080p) [Geo-blocked]
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
-#EXTINF:-1 tvg-id="MBCFM.ae@SD" tvg-logo="https://i.imgur.com/lF8UxvR.png" group-title="Music",MBC FM (United Arab Emirates) (1080p)
+#EXTINF:-1 tvg-id="MBCFM.ae@SD",MBC FM (United Arab Emirates) (1080p)
 https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8
-#EXTINF:-1 tvg-id="MBCFM.ae@SD" tvg-logo="https://i.imgur.com/lF8UxvR.png" group-title="Music",MBC FM (United Arab Emirates) (1080p)
+#EXTINF:-1 tvg-id="MBCFM.ae@SD",MBC FM (United Arab Emirates) (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-fm/3f36f7db6086acf058dc51681c87f8ad/index.m3u8
-#EXTINF:-1 tvg-id="OSNMoviesAction.ae@SD" tvg-logo="https://i.imgur.com/uOzyKup.png" group-title="Movies",OSN Movies Action (United Arab Emirates) (1080p)
-http://116.90.120.151:8000/play/a0ax/index.m3u8
-#EXTINF:-1 tvg-id="PeaceTVChinese.ae@SD" tvg-logo="https://github.com/fawazahmed0/tiger/raw/master/peace/chinese.jpg" group-title="Religious",Peace TV Chinese (United Arab Emirates) (1080p)
+#EXTINF:-1 tvg-id="MBCPlusPower.ae@SD",MBC+ Power (United Arab Emirates) (1080p)
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8
+#EXTINF:-1 tvg-id="MBCPlusVariety.ae@SD",MBC+ Variety (United Arab Emirates) (1080p)
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
+#EXTINF:-1 tvg-id="NickJrArabia.ae@SD",Nick Jr. Arabia (United Arab Emirates) (1080p)
+http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8
+#EXTINF:-1 tvg-id="NickelodeonArabia.ae@SD",Nickelodeon Arabia (United Arab Emirates) (1080i)
+http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
+#EXTINF:-1 tvg-id="NicktoonsArabia.ae@SD",Nicktoons Arabia (United Arab Emirates) (1080i)
+http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8
+#EXTINF:-1 tvg-id="OSNFamily.ae@SD",OSN Family (United Arab Emirates) (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
+#EXTINF:-1 tvg-id="OSNMezze.ae@SD",OSN Mezze (United Arab Emirates) (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8
+#EXTINF:-1 tvg-id="OSNMoviesAction.ae@SD",OSN Movies Action (United Arab Emirates) (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8
+#EXTINF:-1 tvg-id="OSNMoviesHollywood.ae@SD",OSN Movies Hollywood (United Arab Emirates) (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
+#EXTINF:-1 tvg-id="OSNMoviesPremiere.ae@SD",OSN Movies Premiere (United Arab Emirates) (720p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_premiere/index.m3u8
+#EXTINF:-1 tvg-id="OSNSeriesPrime.ae@SD",OSN Series Prime (United Arab Emirates) (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
+#EXTINF:-1 tvg-id="OSNShowcase.ae@SD",OSN Showcase (United Arab Emirates) (720p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8
+#EXTINF:-1 tvg-id="OSNShowcaseClassics.ae@SD",OSN Showcase Classics (United Arab Emirates) (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8
+#EXTINF:-1 tvg-id="PeaceTVChinese.ae@SD",Peace TV Chinese (United Arab Emirates) (1080p)
 https://dzkyvlfyge.erbvr.com/PeaceTvChinese/index.m3u8
-#EXTINF:-1 tvg-id="PeaceTVEnglish.ae@SD" tvg-logo="https://i.imgur.com/rjgCM2B.png" group-title="Religious",Peace TV English (United Arab Emirates) (1080p)
+#EXTINF:-1 tvg-id="PeaceTVEnglish.ae@SD",Peace TV English (United Arab Emirates) (1080p)
 https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8
-#EXTINF:-1 tvg-id="Pulse95Radio.ae@SD" tvg-logo="https://maraya.faulio.com/storage/mediagallery/60/26/fullhd_d5c3c81b0562a76bc63f073a5e0947f309b0215b.png" group-title="Undefined",Pulse95 Radio (United Arab Emirates) (1080p)
+#EXTINF:-1 tvg-id="Pulse95Radio.ae@SD",Pulse95 Radio (United Arab Emirates) (1080p)
 https://svs.itworkscdn.net/pulse95live/pulse96/playlist.m3u8
-#EXTINF:-1 tvg-id="SharjahSports.ae@SD" tvg-logo="https://i.imgur.com/CsEElsJ.png" group-title="Sports",Sharjah Sports (United Arab Emirates) (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="SharjahSports.ae@SD",Sharjah Sports (United Arab Emirates) (1080p) [Geo-blocked]
 https://svs.itworkscdn.net/smc4sportslive/smc4tv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="StarWorldMiddleEast.ae@SD",Star World Middle East (United Arab Emirates) (720p)
+http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8
+#EXTINF:-1 tvg-id="StarWorldMiddleEast.ae@SD",Star World Middle East (United Arab Emirates) (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_world_hd/index.m3u8

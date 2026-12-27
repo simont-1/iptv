@@ -1,19 +1,21 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="CCTV4America.cn@SD" tvg-logo="https://i.imgur.com/gBbLyqh.png" group-title="General",CCTV-4 America (China)
+#EXTINF:-1 tvg-id="CCTV4America.cn@SD",CCTV-4 America (China)
 https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
-#EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD" tvg-logo="https://i.imgur.com/JHv0WxM.png" group-title="Documentary",CGTN Documentary (China)
+#EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD",CGTN Documentary (China)
 https://h5cul1yar48um3t.wcetv.com/hls/cgtnd.m3u8
-#EXTINF:-1 tvg-id="CGTN.cn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png" group-title="News",CGTN (China)
+#EXTINF:-1 tvg-id="CGTN.cn@SD",CGTN (China)
 https://h5cul1yar48um3t.wcetv.com/hls/cgtn.m3u8
-#EXTINF:-1 tvg-id="GuangdongSatelliteTV.cn@SD" tvg-logo="https://parco-zh.github.io/demo/guangdong.jpg" group-title="Undefined",Guangdong Satellite TV (China)
+#EXTINF:-1 tvg-id="GuangdongSatelliteTV.cn@SD",Guangdong Satellite TV (China) [Not 24/7]
 https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8
-#EXTINF:-1 tvg-id="GuangdongTVAmerica.us@SD" tvg-logo="https://i.imgur.com/7J4qGjA.png" group-title="General",Guangdong TV America (United States)
+#EXTINF:-1 tvg-id="GuangdongTVAmerica.us@SD",Guangdong TV America (United States)
 https://h5cul1yar48um3t.wcetv.com/hls/gdtv.m3u8
-#EXTINF:-1 tvg-id="HakkaTV.tw@SD" tvg-logo="https://i.imgur.com/1CdGSbU.png" group-title="Culture",Hakka TV (Taiwan)
+#EXTINF:-1 tvg-id="HakkaTV.tw@SD",Hakka TV (Taiwan) [Not 24/7]
 https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
-#EXTINF:-1 tvg-id="TaiwanIndigenousTV.tw@SD" tvg-logo="https://i.imgur.com/QqIdVqz.png" group-title="General",Taiwan Indigenous TV (Taiwan)
+#EXTINF:-1 tvg-id="TaiwanIndigenousTV.tw@SD",Taiwan Indigenous TV (Taiwan) [Not 24/7]
 https://h5cul1yar48um3t.wcetv.com/hls/titv.m3u8
-#EXTINF:-1 tvg-id="WCETVDigitalChannel318.us@SD" tvg-logo="https://i.imgur.com/l0UO27k.png" group-title="General",WCETV Digital Channel 31.8 (United States)
+#EXTINF:-1 tvg-id="TTVNews.tw@SD",TTV News (Taiwan) [Not 24/7]
+https://hzbq8pjnoxu7ez0.wcetv.com/hls/master-ttvnews.m3u8
+#EXTINF:-1 tvg-id="WCETVDigitalChannel318.us@SD",WCETV Digital Channel 31.8 (United States)
 https://h5cul1yar48um3t.wcetv.com/hls/wcetv318.m3u8
-#EXTINF:-1 tvg-id="YunnanSatelliteTV.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/yunnantv.jpg" group-title="General",Yunnan Satellite TV (China)
+#EXTINF:-1 tvg-id="YunnanSatelliteTV.cn@SD",Yunnan Satellite TV (China) [Not 24/7]
 https://h5cul1yar48um3t.wcetv.com/hls/yunnantv.m3u8

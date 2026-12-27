@@ -1,9 +1,15 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="VietnamToday.vn@HD" tvg-logo="https://i.imgur.com/xW9rY7s.png" group-title="Undefined",Vietnam Today (Vietnam) (1080p)
+#EXTINF:-1 tvg-id="BoxHits.vn@SD",Box Hits (Vietnam) (720p)
+http://antm.dynu.net:14285/rtp/232.84.1.10:8034
+#EXTINF:-1 tvg-id="MusicBox.vn@SD",Music Box (Vietnam) SD (720p)
+http://antm.dynu.net:14285/rtp/232.84.3.144:9588
+#EXTINF:-1 tvg-id="VietnamToday.vn@HD",Vietnam Today (Vietnam) (1080p)
 https://amagi-live.ondemandkorea.com/amgplt0456.m3u8
-#EXTINF:-1 tvg-id="VietnamToday.vn@HD" tvg-logo="https://i.imgur.com/xW9rY7s.png" group-title="Undefined",Vietnam Today (Vietnam) (1080p)
-https://vips-livecdn.fptplay.net/live/media/vietnamtoday/live-hls-avc/index.m3u8
-#EXTINF:-1 tvg-id="VTV1.vn@HD" tvg-logo="https://i.imgur.com/vZYlGIW.png" group-title="Undefined",VTV1 (Vietnam) HD (1080p)
-https://vips-livecdn.fptplay.net/live/media/vtv1/live247-hls-avc/index.m3u8
-#EXTINF:-1 tvg-id="VTV1.vn@HD" tvg-logo="https://i.imgur.com/vZYlGIW.png" group-title="Undefined",VTV1 (Vietnam) HD (720p)
+#EXTINF:-1 tvg-id="VietnamToday.vn@HD",Vietnam Today (Vietnam) (1080p)
+https://live.tvon.vn/s8/hls/vntoday/index.m3u8
+#EXTINF:-1 tvg-id="VTV1.vn@HD",VTV1 (Vietnam) HD (720p)
 https://dethich.pw/vtv1/index.m3u8
+#EXTINF:-1 tvg-id="VTV1.vn@HD",VTV1 (Vietnam) HD (720p)
+https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8
+#EXTINF:-1 tvg-id="VTV1.vn@HD",VTV1 (Vietnam) HD (1080p) [Geo-blocked]
+https://livesct.vtvprime.vn/Live_DASHDRM1/VTV1_HD/manifest.mpd
